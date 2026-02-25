@@ -1,0 +1,235 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+/* Navbar */
+header {
+    background: #fff;
+    padding: 20px 10%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #0056b3;
+}
+
+.logo span {
+    color: #28a745; /* Green to represent Al-Huda/Healing */
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 400;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #0056b3;
+}
+
+.btn-nav {
+    background: #0056b3;
+    color: #fff !important;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,86,179,0.7), rgba(0,86,179,0.7)), 
+                url('https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    padding: 15px 30px;
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+#about {
+    overflow: hidden;
+    background-color: #fff;
+}
+
+#about img {
+    transition: transform 0.5s ease;
+}
+
+#about img:hover {
+    transform: scale(1.02);
+}
+
+#about h6 {
+    letter-spacing: 2px;
+}
+
+#about .lead {
+    color: #555;
+    border-left: 4px solid #0056b3;
+    padding-left: 20px;
+}
+
+/* Customizing the Bootstrap Collapse Button rotation */
+#readMoreBtn[aria-expanded="true"] {
+    background-color: #0056b3;
+    color: white;
+}
+.hover-box {
+    transition: all 0.3s ease;
+    background: #fff;
+    cursor: pointer;
+}
+
+.hover-box:hover {
+    background-color: #f8f9fa;
+    border-color: #0056b3 !important;
+    transform: scale(1.05);
+}
+
+.hover-box h6 {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+/* Icon Colors for different departments */
+.text-success { color: #28a745 !important; }
+.text-danger { color: #dc3545 !important; }
+.text-warning { color: #ffc107 !important; }
+.text-info { color: #17a2b8 !important; }
+
+/* Sections */
+.section-title {
+    text-align: center;
+    margin: 50px 0;
+    font-size: 2rem;
+    color: #0056b3;
+}
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    padding: 0 10%;
+    flex-wrap: wrap;
+}
+
+/* Cards */
+.service-card, .doctor-card {
+    background: #f9f9f9;
+    padding: 30px;
+    width: 30%;
+    margin-bottom: 30px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.service-card:hover, .doctor-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.service-card .icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.doctor-card img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+/* Contact Form */
+.contact-container {
+    max-width: 600px;
+    margin: 0 auto 50px auto;
+    padding: 20px;
+}
+
+#contact-form input, #contact-form select, #contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.btn-submit {
+    width: 100%;
+    padding: 15px;
+    background: #0056b3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    .service-card, .doctor-card { width: 100%; }
+    .hero-content h1 { font-size: 2rem; }
+}
